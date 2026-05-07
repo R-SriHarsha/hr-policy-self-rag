@@ -1,0 +1,14 @@
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-huggingface>=0.1.0
+langgraph>=0.2.20
+python-dotenv>=1.0.1
+pypdf>=5.0.0
+flask>=3.0.3
+flask-cors>=4.0.1
+streamlit>=1.38.0
+sentence-transformers>=3.1.1
+pymongo>=4.8.0
+dnspython>=3.13.0
